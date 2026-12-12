@@ -8,7 +8,6 @@ DNA results and history of the peoples of the Caucasus.
 Public here:
 
 - [design](https://github.com/caucasusdna/design): shared design tokens of both sites.
-- [circassiandna-heritage](https://github.com/caucasusdna/circassiandna-heritage): results widget.
 - [circassiandna-db](https://github.com/caucasusdna/circassiandna-db): database build helper.
 
 Contact: [Telegram](https://t.me/circassianftdna).
